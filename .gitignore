@@ -1,0 +1,16 @@
+# Secrets
+.env
+
+# Data (PaySim CSV ~470 MB, GitHub ki upload cheyyakudadu)
+data/raw/
+data/processed/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+.vscode/
